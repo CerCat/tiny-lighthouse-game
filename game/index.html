@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockwork Lighthouse — a point and click adventure</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="game" width="1280" height="800" aria-label="The Clockwork Lighthouse: a point and click adventure. Click the glowing hotspots to explore, pick up objects, and relight the great lamp before the ship reaches the rocks."></canvas>
+  <p id="status" role="status" aria-live="polite">Click to begin.</p>
+  <p id="help">Mouse: click a hotspot to look or walk there. Click an inventory object, then a hotspot, to use it. Keys: Tab cycles hotspots, Enter uses one, 1–6 picks an inventory object, H hints, M mutes, R restarts.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
